@@ -17,7 +17,7 @@ source env.sh
 export HF_HUB_OFFLINE=1
 export HF_DATASETS_OFFLINE=1
 
-# match CPU config to the Slurm allocation.
+# match CPU config to the Slurm allocation
 export SRUN_CPUS_PER_TASK="$SLURM_CPUS_PER_TASK"
 export OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
 
