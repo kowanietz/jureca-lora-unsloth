@@ -1,5 +1,5 @@
 # JURECA-specific. Adjust this
-export ACCOUNT="rcfd"
+export ACCOUNT="<project>"
 export ROOT="/p/scratch/${ACCOUNT}/${USER}"
 
 # Storage

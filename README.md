@@ -16,6 +16,7 @@ Adjust `ACCOUNT` and `ROOT` in `env.sh` to match your JURECA
 project and scratch directory.
 
 ```bash
+module load uv
 source env.sh
 uv sync --locked
 ```
