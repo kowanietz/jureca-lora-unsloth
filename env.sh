@@ -1,4 +1,4 @@
-# JURECA-specific
+# JURECA-specific. Adjust this
 export ACCOUNT="rcfd"
 export ROOT="/p/scratch/${ACCOUNT}/${USER}"
 
