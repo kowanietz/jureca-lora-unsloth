@@ -1,4 +1,5 @@
 __pycache__/
 *.py[cod]
 .venv/
+unsloth_compiled_cache/
 .ruff_cache/

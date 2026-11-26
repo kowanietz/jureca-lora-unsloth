@@ -69,6 +69,7 @@ def main():
             output_dir=str(OUTPUT_DIR),
             max_length=MAX_SEQ_LENGTH,
             num_train_epochs=args.epochs,
+            packing=False, # disable packing to keep the number of optimizer steps predictable
             per_device_train_batch_size=1,
             per_device_eval_batch_size=1,
             gradient_accumulation_steps=4,
