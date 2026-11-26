@@ -43,7 +43,7 @@ sbatch --account="$ACCOUNT" \
 
 Monitor the job using `squeue` or [LLview](https://llview.fz-juelich.de/).
 
-Inspect the log via `tail -f $LOG_DIR/lora-<jobid>.log`.
+Inspect the log via `tail -f $LOG_DIR/lora-<jobid>.log`. It should look roughly like [this](logs/train.log).
 
 ## Resuming training
 
@@ -71,6 +71,23 @@ sbatch --account="$ACCOUNT" \
 `--epochs` specifies the total number of epochs, not the number
 of additional epochs. Adjust the checkpoint path to an available
 checkpoint.
+
+## Inference
+
+Run an inference smoke test to verify that the trained adapter
+can be loaded and used for generation:
+
+```bash
+sbatch --account="$ACCOUNT" \
+    --output="$LOG_DIR/inference-%j.log" \
+    slurm/inference.sh
+```
+
+The script generates responses to three predefined prompts using
+the adapter saved in `final/`. Feel free to try different prompts in `scripts/inference.py`.
+
+Reference logs for training, resuming, extending, and inference
+are available in [logs/](logs/).
 
 ## Resources
 
