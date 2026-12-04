@@ -90,6 +90,10 @@ the adapter saved in `final/`. Feel free to try different prompts in `scripts/in
 Reference logs for training, resuming, extending, and inference
 are available in [logs/](logs/).
 
+## Acknowledgement
+
+We gratefully acknowledge the computing time granted by the John von Neumann Institute for Computing ([NIC](https://www.john-von-neumann-institut.de/)) and provided on the supercomputer JURECA at Jülich Supercomputing Centre ([JSC](https://www.fz-juelich.de/en/jsc)).
+
 ## Resources
 
 - [JURECA Documentation](https://apps.fz-juelich.de/jsc/hps/jureca/)
